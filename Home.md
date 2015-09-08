@@ -1,0 +1,6 @@
+# Usando com o eclipse
+* Para usar o estória com o Eclipse é necessário fazer o download do `estoria.jar`.
+* Após isso é necessário incluir o `estoria.jar` ao build path do seu projeto.
+* Clique com o botão direito no projeto > Buid Path > Add External Archives... > estoria.jar
+* Certifique-se que a biblioteca do Estória seja incluída no buid path antes da biblioteca do JUnit.
+* Clique com o botão direito no projeto > Buid Path > Configure Buid Path... > Order and Export

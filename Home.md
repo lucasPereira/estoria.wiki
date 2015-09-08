@@ -4,3 +4,4 @@
 * Clique com o botão direito no projeto > Build Path > Add External Archives... > estoria.jar.
 * Certifique-se que a biblioteca do Estória seja incluída no build path antes da biblioteca do JUnit.
 * Clique com o botão direito no projeto > Buid Path > Configure Buid Path... > Order and Export:
+![Ordem do Estória no build path do projeto no Eclipse](https://raw.githubusercontent.com/lucasPereira/estoria/master/png/ordemDoEstoriaDoBuidPath.png)
